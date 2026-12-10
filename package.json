@@ -1,0 +1,21 @@
+{
+  "name": "avtalskollen-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Avtalskollen som iOS-app (Capacitor). Sajten själv behöver ingen byggprocess.",
+  "scripts": {
+    "build": "node scripts/copy-web.js",
+    "sync": "npm run build && npx cap sync ios",
+    "open:ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/ios": "^9.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.1"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

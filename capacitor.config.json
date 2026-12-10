@@ -1,0 +1,8 @@
+{
+  "appId": "info.avtalskollen.app",
+  "appName": "Avtalskollen",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

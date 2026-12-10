@@ -8,16 +8,13 @@
 (function () {
   'use strict';
 
-  const PDFJS_VERSION = '3.11.174';
-
   function getLib() {
     const lib = window.pdfjsLib;
     if (!lib) {
-      throw new PdfError('PDF-läsaren kunde inte laddas. Kontrollera internetanslutningen och ladda om sidan.');
+      throw new PdfError('PDF-läsaren kunde inte laddas. Ladda om sidan och försök igen.');
     }
     if (!lib.GlobalWorkerOptions.workerSrc) {
-      lib.GlobalWorkerOptions.workerSrc =
-        `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/${PDFJS_VERSION}/pdf.worker.min.js`;
+      lib.GlobalWorkerOptions.workerSrc = 'js/vendor/pdf.worker.min.js';
     }
     return lib;
   }
