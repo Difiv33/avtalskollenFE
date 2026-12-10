@@ -485,6 +485,13 @@
 
   document.addEventListener('DOMContentLoaded', init);
 
+  // Installerbar webbapp: offline-stöd via service worker (bara över https eller localhost)
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch(err => console.warn('Service worker kunde inte registreras', err));
+    });
+  }
+
   // Exponera för test i konsolen
   window.Avtalskollen = { analyze, detectType, loadFile };
 })();

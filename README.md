@@ -28,7 +28,7 @@ avtalskollen/
 
 En PDF kan dras och släppas i textrutan, klistras in som fil (Ctrl/Cmd + V) eller väljas med knappen **Ladda upp PDF / .txt**. Texten läses ut från alla sidor, rader som brutits av sidbredden fogas ihop till hela meningar och granskningen startar automatiskt.
 
-- PDF-läsaren ([pdf.js](https://mozilla.github.io/pdf.js/)) hämtas från cdnjs, så sidan behöver internetanslutning för PDF-funktionen. Själva filen lämnar aldrig datorn.
+- PDF-läsaren ([pdf.js](https://mozilla.github.io/pdf.js/) 3.11.174, Apache 2.0) ligger lokalt i `js/vendor/`, så PDF-funktionen fungerar även offline och i appen. Själva filen lämnar aldrig enheten.
 - Inskannade PDF:er (bilder av papper) innehåller ingen text. Användaren får då ett meddelande om att köra OCR först.
 - Lösenordsskyddade PDF:er stöds inte.
 
